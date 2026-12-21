@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-07-25T21:53:15.480Z",
+  "fetchedAt": "2026-12-21T10:19:26.950Z",
   "source": "https://api.semanticscholar.org/graph/v1/author/1419516441/papers",
   "papers": {
     "e1e1b14c8862a9e73b79ca06f3756e7c1f5d1057": {
@@ -23,13 +23,14 @@
     "7655474fe5524b7e1aa5ebeb9de6a7464f3eb8bc": {
       "title": "Long-Range Seasonal Forecasting of 2m-Temperature with Machine Learning",
       "year": 2021,
-      "citations": 3,
+      "citations": 4,
       "arxiv": "2102.00085",
       "url": "https://www.semanticscholar.org/paper/7655474fe5524b7e1aa5ebeb9de6a7464f3eb8bc"
     }
   },
   "newPapers": [],
   "unmatched": [
+    "ML-based Probabilistic Prediction of 2m Temperature and Total Precipitation",
     "Learning Level Set Method by Echo State Network for Image Segmentation"
   ]
 }
