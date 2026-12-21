@@ -66,13 +66,13 @@ const jetbrainsMono = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Thabang Mashinini-Sekgoto | Applied AI, Data Science & AI Engineering',
+    default: 'Thabang Mashinini-Sekgoto | Lead Data Scientist',
     template: '%s | Thabang M-S',
   },
   description:
-    'I build production AI and data systems, reusable open source infrastructure, and applied research grounded in real problems. Nine years across banking, telecommunications, applied research and higher education. Author of Ubunye Engine.',
+    'Lead Data Scientist at Absa with a decade across research and industry, from IBM Research to Vodacom. I lead data science teams and build the platforms and machine learning systems they run on. Founder of Ubunye AI Ecosystems.',
   openGraph: {
-    images: ogImages('Thabang Mashinini-Sekgoto, applied AI, data science and AI engineering'),
+    images: ogImages('Thabang Mashinini-Sekgoto, Lead Data Scientist'),
     type: 'website',
     siteName: 'Thabang Mashinini-Sekgoto',
     locale: 'en_ZA',

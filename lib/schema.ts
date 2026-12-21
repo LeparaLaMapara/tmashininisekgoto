@@ -177,9 +177,9 @@ export function personSchema() {
     url: SITE_URL,
     mainEntityOfPage: absoluteUrl('/about'),
     image: absoluteUrl('/avatar.svg'),
-    jobTitle: 'Lead Data Scientist, AI Engineer and Applied Researcher',
+    jobTitle: 'Lead Data Scientist',
     description:
-      'Builds production AI and data systems, reusable open source infrastructure and applied research. Nine years across banking, telecommunications, applied research and higher education. Author of Ubunye Engine and founder of Ubunye AI Ecosystems.',
+      'Builds production AI and data systems, reusable open source infrastructure and applied research. A decade across banking, telecommunications, applied research and higher education. Author of Ubunye Engine and founder of Ubunye AI Ecosystems.',
     worksFor: orgRef('absa-group'),
     affiliation: [orgRef('ubunye-ai-ecosystems')],
     alumniOf: orgRef('wits'),

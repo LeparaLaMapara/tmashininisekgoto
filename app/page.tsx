@@ -5,7 +5,6 @@ import { personSchema, organizationsSchema } from '@/lib/schema'
 import { getAllPosts } from '@/lib/blog'
 import { SOCIAL_LINKS } from '@/lib/data'
 import Link from 'next/link'
-import Image from 'next/image'
 import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import { DestinationBoard, LiveryStripes } from '@/components/home/taxi-route'
 import { LevelSetPlay } from '@/components/about/play/level-set'
@@ -27,6 +26,9 @@ export const metadata: Metadata = {
  * board rolls through what he is curious about, each question is its own
  * painted board in a livery colour, his MSc is playable here, and a strip of
  * his own photographs closes the page.
+ *
+ * 2026-12-21: made professional. Senior headline and lede, the board shows
+ * his career route, and the photograph strip and hobbies came off.
  */
 const QUESTIONS: { question: string; answer: string; href: string; color: string }[] = [
   {
@@ -53,16 +55,6 @@ const QUESTIONS: { question: string; answer: string; href: string; color: string
     href: 'https://github.com/ubunye-ai-ecosystems/flood-extent-mapping',
     color: '#f2b705',
   },
-]
-
-/** A few of his own photographs, from /public/vision. */
-const PHOTOS = [
-  { n: '07', alt: 'Johannesburg against an orange sunset' },
-  { n: '01', alt: 'Clouds and land seen from a plane window' },
-  { n: '13', alt: 'A tower block with yellow balconies' },
-  { n: '36', alt: 'A silhouette on a wall against bright yellow' },
-  { n: '21', alt: 'Curved black arches against a white sky' },
-  { n: '46', alt: 'The Wits Great Hall in the snow' },
 ]
 
 /** A question as its own painted board: a thick livery-coloured edge and a hard shadow. */
@@ -176,7 +168,7 @@ export default function Home() {
             <Label>Try one</Label>
             <p className="mb-5 text-lg text-ivory/85 leading-relaxed">
               My Masters asked how you teach a computer to understand how a shape moves. Here is the idea, running
-              on my own photographs.
+              on real photographs.
             </p>
             <LevelSetPlay />
           </section>
@@ -196,22 +188,11 @@ export default function Home() {
             </section>
           )}
 
-          <section className="mt-20">
-            <Label>What I see</Label>
-            <Link href="/about#outside" className="contact-sheet grid grid-cols-3 sm:grid-cols-6 gap-2" aria-label="More about me and my photographs">
-              {PHOTOS.map((p) => (
-                <span key={p.n} className="contact-frame relative aspect-square overflow-hidden border-2 border-ivory">
-                  <Image src={`/vision/v${p.n}.jpg`} alt={p.alt} fill sizes="(min-width: 640px) 120px, 33vw" className="object-cover" />
-                </span>
-              ))}
-            </Link>
-          </section>
-
           <section className="mt-24 border-t-2 border-border pt-10">
             <p className="text-xl sm:text-2xl leading-relaxed text-ivory">
-              Got a difficult question?{' '}
+              To discuss a role, a project or a collaboration,{' '}
               <a href={`mailto:${SOCIAL_LINKS.email}`} className="inline-block bg-[#ffd23f] px-2 font-semibold text-[#111111] hover:underline">
-                Email me.
+                email me.
               </a>
             </p>
           </section>

@@ -111,16 +111,6 @@ export default function NowPage() {
         </ul>
       </div>
 
-      {/* Away from the screen, in his words from the about page. */}
-      <div className="mt-12">
-        <h2 className="font-display text-2xl font-semibold text-ivory">
-          Away from the screen
-        </h2>
-        <p className="mt-3 text-muted leading-relaxed">
-          Learning to rest. Sleeping, travelling, taking photographs, watching anime,
-          spending time with people. Occasionally doing nothing at all.
-        </p>
-      </div>
 
       <p className="mt-16 border-t border-border pt-8 text-muted">
         Want to work together?{' '}

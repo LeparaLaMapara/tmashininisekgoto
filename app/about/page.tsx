@@ -1,7 +1,5 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import Image from 'next/image'
-import { ArrowUpRight } from 'lucide-react'
 import { profileOpenGraph } from '@/lib/site'
 import { JsonLd } from '@/components/seo/json-ld'
 import { profilePageSchema, breadcrumbSchema } from '@/lib/schema'
@@ -21,26 +19,10 @@ export const metadata: Metadata = {
  * proper headline (his title, not a wish) and his story in a composed,
  * professional register. Each role shows its title, years and impact,
  * taken from the CV data in lib/data.ts; keep the two in step. No PhD.
+ * He names Absa as his employer (2026-12-21). No hobbies or photography.
  */
 
 const UBUNYE = 'https://uaie.vercel.app'
-const INSTAGRAM = 'https://www.instagram.com/thabanglukhetho/'
-
-/** A few of his own photographs, from the ThabangVision tiles in /public/vision. */
-const PHOTOS = [
-  { n: '01', alt: 'Clouds and land seen from a plane window' },
-  { n: '05', alt: 'The Union Buildings under a deep blue sky' },
-  { n: '07', alt: 'Johannesburg against an orange sunset' },
-  { n: '13', alt: 'A tower block with yellow balconies' },
-  { n: '15', alt: 'A white lighthouse under clouds' },
-  { n: '21', alt: 'Curved black arches against a white sky' },
-  { n: '31', alt: 'Green hills in the Drakensberg' },
-  { n: '34', alt: 'An empty city street with a white centre line' },
-  { n: '36', alt: 'A silhouette on a wall against bright yellow' },
-  { n: '38', alt: 'A road at golden hour' },
-  { n: '42', alt: 'A palm tree under a stormy sky' },
-  { n: '46', alt: 'The Wits Great Hall in the snow' },
-]
 
 
 const LINKCLS = 'inline-flex items-center gap-1.5 font-semibold text-synapse-ink underline underline-offset-4 hover:no-underline'
@@ -152,7 +134,7 @@ export default function AboutPage() {
             </h1>
           </div>
           <p className="mt-10 text-lg sm:text-xl text-ivory/90 leading-relaxed">
-            I lead data science at one of South Africa&apos;s largest banks, setting the technical direction,
+            I lead data science at Absa, setting the technical direction,
             delivery standards and team development for the capability. For the past decade I have worked as a
             research scientist, data scientist and AI engineer at IBM Research, Vodacom, Wits and the CSIR,
             leading teams and taking machine learning from research into production at national scale. I am
@@ -217,34 +199,12 @@ export default function AboutPage() {
           </p>
         </Section>
 
-        <Section id="outside" label="Beyond the day job">
+        <Section id="outside" label="Open source">
           <p>
             I am the founder of{' '}
             <a href={UBUNYE} target="_blank" rel="noopener noreferrer" className={LINKCLS}>Ubunye AI Ecosystems</a>,
             an open source lab where I build and release tools for data engineering, geospatial analysis and
             artificial intelligence.
-          </p>
-          <p>
-            I am also a photographer, with a focus on architecture, people and landscapes.
-          </p>
-          <a
-            href={INSTAGRAM}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="about-photos contact-sheet group mt-2 grid grid-cols-4 sm:grid-cols-6 gap-2"
-            aria-label="See my photography on Instagram"
-          >
-            {PHOTOS.map((p) => (
-              <span key={p.n} className="contact-frame relative aspect-square overflow-hidden border-2 border-ivory">
-                <Image src={`/vision/v${p.n}.jpg`} alt={p.alt} fill sizes="120px" className="object-cover" />
-              </span>
-            ))}
-          </a>
-          <p>
-            <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer" className={LINKCLS}>
-              More of my photographs
-              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-            </a>
           </p>
         </Section>
 
