@@ -5,7 +5,6 @@ import { personSchema, organizationsSchema } from '@/lib/schema'
 import { getAllPosts } from '@/lib/blog'
 import { SOCIAL_LINKS } from '@/lib/data'
 import Link from 'next/link'
-import Image from 'next/image'
 import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import { DestinationBoard, LiveryStripes } from '@/components/home/taxi-route'
 import { LevelSetPlay } from '@/components/about/play/level-set'
@@ -27,6 +26,9 @@ export const metadata: Metadata = {
  * board rolls through what he is curious about, each question is its own
  * painted board in a livery colour, his MSc is playable here, and a strip of
  * his own photographs closes the page.
+ *
+ * 2026-12-21: made professional. Senior headline and lede, the board shows
+ * his career route, and the photograph strip and hobbies came off.
  */
 const QUESTIONS: { question: string; answer: string; href: string; color: string }[] = [
   {
@@ -53,16 +55,6 @@ const QUESTIONS: { question: string; answer: string; href: string; color: string
     href: 'https://github.com/ubunye-ai-ecosystems/flood-extent-mapping',
     color: '#f2b705',
   },
-]
-
-/** A few of his own photographs, from /public/vision. */
-const PHOTOS = [
-  { n: '07', alt: 'Johannesburg against an orange sunset' },
-  { n: '01', alt: 'Clouds and land seen from a plane window' },
-  { n: '13', alt: 'A tower block with yellow balconies' },
-  { n: '36', alt: 'A silhouette on a wall against bright yellow' },
-  { n: '21', alt: 'Curved black arches against a white sky' },
-  { n: '46', alt: 'The Wits Great Hall in the snow' },
 ]
 
 /** A question as its own painted board: a thick livery-coloured edge and a hard shadow. */
@@ -144,16 +136,17 @@ export default function Home() {
           <p className="font-mono text-sm text-muted mb-4">Thabang Mashinini-Sekgoto</p>
           <div className="sign-board px-6 py-7 sm:px-8 sm:py-8">
             <h1 className="font-sign uppercase text-[1.9rem] leading-[1.05] sm:text-5xl text-balance">
-              Give me the hardest problem. I&apos;ll make it simple.
+              I turn research into systems that run at national scale.
             </h1>
           </div>
 
           <div className="mt-10 space-y-4 text-lg sm:text-xl leading-relaxed text-ivory/90">
             <p>
-              I&apos;ve always wanted to be a scientist. I go towards difficult things, work them out, and then
-              explain them so anyone can use them.
+              I&apos;m a Lead Data Scientist with a decade of experience across research and industry, from IBM Research
+              to national telecommunications and banking. I lead data science teams and build the platforms,
+              standards and machine learning systems they run on.
             </p>
-            <p>I build because I enjoy building. I write because I love the moment someone understands.</p>
+            <p>I also build open source tools, and I write to make complex ideas accessible.</p>
           </div>
 
           <section className="mt-20">
@@ -175,7 +168,7 @@ export default function Home() {
             <Label>Try one</Label>
             <p className="mb-5 text-lg text-ivory/85 leading-relaxed">
               My Masters asked how you teach a computer to understand how a shape moves. Here is the idea, running
-              on my own photographs.
+              on real photographs.
             </p>
             <LevelSetPlay />
           </section>
@@ -195,22 +188,11 @@ export default function Home() {
             </section>
           )}
 
-          <section className="mt-20">
-            <Label>What I see</Label>
-            <Link href="/about#outside" className="contact-sheet grid grid-cols-3 sm:grid-cols-6 gap-2" aria-label="More about me and my photographs">
-              {PHOTOS.map((p) => (
-                <span key={p.n} className="contact-frame relative aspect-square overflow-hidden border-2 border-ivory">
-                  <Image src={`/vision/v${p.n}.jpg`} alt={p.alt} fill sizes="(min-width: 640px) 120px, 33vw" className="object-cover" />
-                </span>
-              ))}
-            </Link>
-          </section>
-
           <section className="mt-24 border-t-2 border-border pt-10">
             <p className="text-xl sm:text-2xl leading-relaxed text-ivory">
-              Got a difficult question?{' '}
+              To discuss a role, a project or a collaboration,{' '}
               <a href={`mailto:${SOCIAL_LINKS.email}`} className="inline-block bg-[#ffd23f] px-2 font-semibold text-[#111111] hover:underline">
-                Email me.
+                email me.
               </a>
             </p>
           </section>

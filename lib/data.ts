@@ -1470,8 +1470,8 @@ export const BIO = {
    * the homepage, the metadata and the machine readable files cannot drift
    * apart from each other.
    */
-  disciplines: 'Applied AI · Data Science · AI Engineering · Research',
-  shortBio: `I have spent nine years building and deploying data and AI systems inside real organisations, across banking, telecommunications, applied research and higher education. That work kept surfacing the same problem: moving data science out of experimentation and into systems that run reliably. My work now spans data science, AI engineering, applied research and reusable open source infrastructure.`,
+  disciplines: 'Data Science · Applied Research · AI Engineering',
+  shortBio: `I have spent a decade building and deploying data and AI systems inside real organisations, across banking, telecommunications, applied research and higher education. That work kept surfacing the same problem: moving data science out of experimentation and into systems that run reliably. My work now spans data science, AI engineering, applied research and reusable open source infrastructure.`,
   philosophy: 'Strive to build things that make a difference.',
   hobbies: [
     { emoji: '📷', label: 'Photography' },
