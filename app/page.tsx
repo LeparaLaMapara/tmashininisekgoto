@@ -150,10 +150,10 @@ export default function Home() {
 
           <div className="mt-10 space-y-4 text-lg sm:text-xl leading-relaxed text-ivory/90">
             <p>
-              I&apos;ve always wanted to be a scientist. I go towards difficult things, work them out, and then
-              explain them so anyone can use them.
+              I&apos;m a Lead Data Scientist and AI engineer. I take on difficult problems in data and machine
+              learning, solve them properly, and make the results simple enough for anyone to use.
             </p>
-            <p>I build because I enjoy building. I write because I love the moment someone understands.</p>
+            <p>I build open source tools, and I write to make complex ideas accessible.</p>
           </div>
 
           <section className="mt-20">
