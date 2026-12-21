@@ -150,7 +150,7 @@ export default function Home() {
 
           <div className="mt-10 space-y-4 text-lg sm:text-xl leading-relaxed text-ivory/90">
             <p>
-              I&apos;m a Lead Data Scientist with nearly a decade across research and industry, from IBM Research
+              I&apos;m a Lead Data Scientist with a decade of experience across research and industry, from IBM Research
               to national telecommunications and banking. I lead data science teams and build the platforms,
               standards and machine learning systems they run on.
             </p>

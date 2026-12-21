@@ -153,7 +153,7 @@ export default function AboutPage() {
           </div>
           <p className="mt-10 text-lg sm:text-xl text-ivory/90 leading-relaxed">
             I lead data science at one of South Africa&apos;s largest banks, setting the technical direction,
-            delivery standards and team development for the capability. Over nearly a decade I have worked as a
+            delivery standards and team development for the capability. For the past decade I have worked as a
             research scientist, data scientist and AI engineer at IBM Research, Vodacom, Wits and the CSIR,
             leading teams and taking machine learning from research into production at national scale. I am
             from Soshanguve, South Africa, with a foundation in the physical sciences and applied mathematics.
