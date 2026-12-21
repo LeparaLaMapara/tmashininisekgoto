@@ -114,7 +114,7 @@ export default function AboutPage() {
           <p className="font-mono text-sm text-muted mb-4">About</p>
           <div className="sign-board px-6 py-7 sm:px-8 sm:py-8">
             <h1 className="font-sign uppercase text-[1.9rem] leading-[1.05] sm:text-5xl text-balance">
-              Lead Data Scientist, AI Engineer and Applied Researcher
+              Lead Data Scientist
             </h1>
           </div>
           <p className="mt-10 text-lg sm:text-xl text-ivory/90 leading-relaxed">
