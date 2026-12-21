@@ -19,9 +19,8 @@ export const metadata: Metadata = {
 /**
  * The about page, made professional on 2026-12-21 at Thabang's request: a
  * proper headline (his title, not a wish) and his story in a composed,
- * professional register. It keeps the 2026-11-17 rules: what each place
- * taught him, in order, with no figures (numbers and dates live on /resume)
- * and no PhD.
+ * professional register. Each role shows its title, years and impact,
+ * taken from the CV data in lib/data.ts; keep the two in step. No PhD.
  */
 
 const UBUNYE = 'https://uaie.vercel.app'
@@ -46,40 +45,68 @@ const PHOTOS = [
 
 const LINKCLS = 'inline-flex items-center gap-1.5 font-semibold text-synapse-ink underline underline-offset-4 hover:no-underline'
 
-/** Experience, oldest first. No figures here: they live on /resume. */
-const PLACES: { place: string; text: string[] }[] = [
+/** Experience, oldest first. Titles, periods and impact match lib/data.ts (the CV). */
+const PLACES: { place: string; role: string; period: string; text: string[]; impact: string }[] = [
   {
     place: 'CSIR',
+    role: 'Data Scientist and Software Engineer',
+    period: '2017 – 2018',
     text: [
-      'I joined the CSIR as a vacation student, working on predictive analytics and decision-support systems for municipalities, including youth unemployment and service delivery: what drives them, what to monitor and where to intervene. It showed me early how data and algorithms can inform public decisions that directly affect people.',
+      'Built predictive analytics and decision-support systems for municipalities, covering youth unemployment and service delivery: what drives them, what to monitor and where to intervene.',
     ],
+    impact:
+      'Django-based decision-support systems serving 17 municipalities, including the City of Cape Town. Recognised for innovation by the Mail & Guardian, the CSIR and the Department of Science and Technology.',
   },
   {
     place: 'University of the Witwatersrand',
+    role: 'Data Scientist, Business Intelligence Services',
+    period: '2018 – 2020',
     text: [
-      'In the university’s Business Intelligence Services I built analytics and machine learning systems for institutional planning and student success, identifying where students needed support. Because student success also drives government subsidy, the work benefited students and the institution alike. It was the first time a system I built served an entire university. I also ran artificial intelligence and machine learning workshops for students and institutional researchers.',
+      'Built analytics and machine learning systems for institutional planning and student success, showing faculties where students needed support, and ran AI and machine learning workshops for staff and students.',
     ],
+    impact:
+      'A clustering-based recommendation system for the Faculty of Humanities, with more than R2 million a year in government subsidy impact attributed to it.',
   },
   {
     place: 'IBM Research',
+    role: 'Machine Learning Research Scientist',
+    period: '2020 – 2021',
     text: [
-      'As a Machine Learning Research Scientist I worked with colleagues in the USA, Brazil, China and Japan on petabyte-scale satellite and climate data, combining imagery with tabular data and classical models with neural networks. I saw research move from idea to publication to production in IBM PAIRS, a geospatial platform used by insurers and food security teams worldwide. During COVID-19 I contributed to the Gauteng risk dashboard that the provincial health department used for planning.',
+      'Applied machine learning research on petabyte-scale satellite and climate data with colleagues in the USA, Brazil, China and Japan, taking research from idea to publication to production.',
     ],
+    impact:
+      'Climate-forecasting models deployed into IBM PAIRS Geoscope, a co-authored NeurIPS 2020 workshop paper, and a contribution to the Gauteng COVID-19 risk dashboard used for provincial health planning.',
   },
   {
     place: 'Vodacom',
+    role: 'Senior Data Scientist',
+    period: '2021 – 2024',
     text: [
-      'As a Senior Data Scientist I built real-time analytics and optimisation for national telecommunications infrastructure. Every tower carries a profile: the customers it serves, the revenue it generates, its backup power needs, and the hospitals, banks and households that depend on it. The data arrived live, noisy and unlabelled, so the work called for filtering and probabilistic methods to quantify uncertainty, mathematical optimisation, and streaming systems I built on Kafka and PyFlink.',
-      'I also led a team of graduate data scientists and machine learning engineers: assigning and shaping their work, mentoring them in machine learning and software engineering, and developing how they presented their ideas.',
+      'Led a team of ten data scientists and machine learning engineers building real-time analytics and optimisation for national network infrastructure, using probabilistic methods, constrained optimisation and streaming systems on Kafka and PyFlink.',
     ],
+    impact:
+      'Smart Generator Optimisation across more than 15,000 sites, contributing approximately R1 billion in annual operational savings. Vodacom Star Award, 2022.',
   },
   {
     place: 'Absa',
+    role: 'Lead Data Scientist',
+    period: '2024 – present',
     text: [
-      'As Lead Data Scientist I lead a data science capability across technical direction, delivery standards and team development. The largest opportunity was not in the models but in how the team worked. I introduced shared documentation, open planning and regular progress reviews, then the engineering foundations beneath them: automated testing, code review, common standards for building and running models, and pipelines that validate every change.',
-      'Ubunye Engine, which grew out of my own research, became the foundation of that platform, and I trained and onboarded the team onto the new way of working.',
+      'Lead a data science capability across technical direction, delivery standards and team development. Built the engineering foundations from scratch on Databricks and Ubunye Engine: automated testing, code review, CI/CD and shared standards for building and running models.',
     ],
+    impact:
+      'Telematics processing cut from months to under a day, Ubunye Engine processing more than 100 million events a day for over ten products, and flood forecasting modernised for underwriting.',
   },
+]
+
+/** Areas of expertise, drawn from the work above. */
+const EXPERTISE = [
+  'Machine learning and applied research',
+  'Geospatial, satellite and climate data',
+  'Real-time streaming systems',
+  'Data platforms and MLOps',
+  'Mathematical optimisation',
+  'Team leadership and capability building',
 ]
 
 function Section({ id, label, children }: { id?: string; label: string; children: React.ReactNode }) {
@@ -126,6 +153,14 @@ export default function AboutPage() {
           </p>
         </header>
 
+        <Section id="expertise" label="Areas of expertise">
+          <ul className="flex flex-wrap gap-2">
+            {EXPERTISE.map((e) => (
+              <li key={e} className="border-2 border-border px-3 py-1.5 text-base text-ivory/90">{e}</li>
+            ))}
+          </ul>
+        </Section>
+
         <Section id="learned" label="Education">
           <p>
             I studied physics, chemistry, astronomy, and pure and applied mathematics at the University of the
@@ -135,16 +170,19 @@ export default function AboutPage() {
             transformers, and I implemented every method from first principles in NumPy. That research shaped
             how I work: I think in systems and build from the mathematics up.
           </p>
-          <LevelSetPlay />
         </Section>
 
         <Section id="places" label="Experience">
           <dl className="divide-y-2 divide-border border-y-2 border-border">
             {PLACES.map((p) => (
               <div key={p.place} className="py-6">
-                <dt className="font-display text-xl font-bold text-ivory mb-3">{p.place}</dt>
-                <dd className="space-y-4">
+                <dt className="mb-3">
+                  <span className="block font-display text-xl font-bold text-ivory">{p.place}</span>
+                  <span className="block font-mono text-sm text-muted mt-1">{p.role} · {p.period}</span>
+                </dt>
+                <dd className="space-y-3">
                   {p.text.map((t) => <p key={t.slice(0, 24)}>{t}</p>)}
+                  <p><span className="font-semibold text-ivory">Impact:</span> {p.impact}</p>
                 </dd>
               </div>
             ))}
@@ -194,6 +232,10 @@ export default function AboutPage() {
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </p>
+        </Section>
+
+        <Section id="masters" label="My Masters research, in your browser">
+          <LevelSetPlay />
         </Section>
 
         <section className="mt-24 border-t-2 border-border pt-10">
