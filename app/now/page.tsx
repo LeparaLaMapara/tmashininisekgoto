@@ -13,7 +13,7 @@ import { BIO } from '@/lib/data'
  * dated, because a now page without a date cannot say when "now" was.
  * Update LAST_UPDATED whenever the text changes.
  */
-const LAST_UPDATED = '2026-09-29'
+const LAST_UPDATED = '2026-12-21'
 
 const BUILDING = [
   {
