@@ -11,7 +11,7 @@ import { SOCIAL_LINKS } from '@/lib/data'
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'Thabang Mashinini-Sekgoto, Lead Data Scientist, AI engineer and applied researcher: his education, his experience across research, telecommunications and financial services, and the open source work of Ubunye AI Ecosystems.',
+    'Thabang Mashinini-Sekgoto, Lead Data Scientist, research scientist and AI engineer: his education, his experience across research, telecommunications and financial services, and the open source work of Ubunye AI Ecosystems.',
   alternates: { canonical: '/about' },
   openGraph: profileOpenGraph('/about'),
 }
@@ -100,7 +100,7 @@ export default function AboutPage() {
             path: '/about',
             name: 'About Thabang Mashinini-Sekgoto',
             description:
-              'Thabang Mashinini-Sekgoto, Lead Data Scientist, AI engineer and applied researcher: education, experience and open source work.',
+              'Thabang Mashinini-Sekgoto, Lead Data Scientist, research scientist and AI engineer: education, experience and open source work.',
           }),
           breadcrumbSchema([
             { name: 'Home', path: '/' },
@@ -118,7 +118,7 @@ export default function AboutPage() {
             </h1>
           </div>
           <p className="mt-10 text-lg sm:text-xl text-ivory/90 leading-relaxed">
-            I am a data scientist and AI engineer from Soshanguve, South Africa, with a foundation in the
+            I am a data scientist, research scientist and AI engineer from Soshanguve, South Africa, with a foundation in the
             physical sciences and applied mathematics. My career spans machine learning research, production
             data platforms and team leadership, across academia, research, telecommunications and financial
             services. I specialise in taking difficult technical problems and turning them into reliable systems
