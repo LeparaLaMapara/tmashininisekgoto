@@ -144,16 +144,17 @@ export default function Home() {
           <p className="font-mono text-sm text-muted mb-4">Thabang Mashinini-Sekgoto</p>
           <div className="sign-board px-6 py-7 sm:px-8 sm:py-8">
             <h1 className="font-sign uppercase text-[1.9rem] leading-[1.05] sm:text-5xl text-balance">
-              Give me the hardest problem. I&apos;ll make it simple.
+              I turn research into systems that run at national scale.
             </h1>
           </div>
 
           <div className="mt-10 space-y-4 text-lg sm:text-xl leading-relaxed text-ivory/90">
             <p>
-              I&apos;m a Lead Data Scientist and AI engineer. I take on difficult problems in data and machine
-              learning, solve them properly, and make the results simple enough for anyone to use.
+              I&apos;m a Lead Data Scientist with nearly a decade across research and industry, from IBM Research
+              to national telecommunications and banking. I lead data science teams and build the platforms,
+              standards and machine learning systems they run on.
             </p>
-            <p>I build open source tools, and I write to make complex ideas accessible.</p>
+            <p>I also build open source tools, and I write to make complex ideas accessible.</p>
           </div>
 
           <section className="mt-20">

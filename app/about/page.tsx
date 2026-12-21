@@ -92,11 +92,18 @@ const PLACES: { place: string; role: string; period: string; text: string[]; imp
     role: 'Lead Data Scientist',
     period: '2024 – present',
     text: [
-      'Lead a data science capability across technical direction, delivery standards and team development. Built the engineering foundations from scratch on Databricks and Ubunye Engine: automated testing, code review, CI/CD and shared standards for building and running models.',
+      'Leads a data science capability across technical direction, delivery standards and team development, and built its engineering foundations from scratch on Databricks and Ubunye Engine: automated testing, code review, CI/CD and shared standards for building and running models.',
     ],
     impact:
       'Telematics processing cut from months to under a day, Ubunye Engine processing more than 100 million events a day for over ten products, and flood forecasting modernised for underwriting.',
   },
+]
+
+/** Degrees, newest first, matching lib/data.ts. */
+const EDUCATION = [
+  { degree: 'MSc in Computer Science (Distinction)', year: '2019' },
+  { degree: 'BSc Honours in Computer Science', year: '2017' },
+  { degree: 'BSc in Computational and Applied Mathematics and Astronomy', year: '2016' },
 ]
 
 /** Areas of expertise, drawn from the work above. */
@@ -145,11 +152,11 @@ export default function AboutPage() {
             </h1>
           </div>
           <p className="mt-10 text-lg sm:text-xl text-ivory/90 leading-relaxed">
-            I am a data scientist, research scientist and AI engineer from Soshanguve, South Africa, with a foundation in the
-            physical sciences and applied mathematics. My career spans machine learning research, production
-            data platforms and team leadership, across academia, research, telecommunications and financial
-            services. I specialise in taking difficult technical problems and turning them into reliable systems
-            that people can use.
+            I lead data science at one of South Africa&apos;s largest banks, setting the technical direction,
+            delivery standards and team development for the capability. Over nearly a decade I have worked as a
+            research scientist, data scientist and AI engineer at IBM Research, Vodacom, Wits and the CSIR,
+            leading teams and taking machine learning from research into production at national scale. I am
+            from Soshanguve, South Africa, with a foundation in the physical sciences and applied mathematics.
           </p>
         </header>
 
@@ -162,11 +169,18 @@ export default function AboutPage() {
         </Section>
 
         <Section id="learned" label="Education">
+          <dl className="divide-y-2 divide-border border-y-2 border-border">
+            {EDUCATION.map((d) => (
+              <div key={d.degree} className="py-4 sm:flex sm:items-baseline sm:justify-between sm:gap-6">
+                <dt className="font-display text-lg font-bold text-ivory">{d.degree}</dt>
+                <dd className="font-mono text-sm text-muted sm:shrink-0 sm:whitespace-nowrap">University of the Witwatersrand · {d.year}</dd>
+              </div>
+            ))}
+          </dl>
           <p>
-            I studied physics, chemistry, astronomy, and pure and applied mathematics at the University of the
-            Witwatersrand, where I went on to complete my Honours and Masters. My Masters research asked how a
-            computer can learn to understand how a shape moves over time. It brought together differential
-            equations, computer vision and the recurrent neural networks of the period (LSTMs and GRUs), before
+            My MSc thesis, <em>Learning Level Set Method by Echo State Network for Image Segmentation</em>, asked
+            how a computer can learn to understand how a shape moves over time. It brought together differential
+            equations, computer vision and the recurrent neural networks of the period (echo state networks, LSTMs and GRUs), before
             transformers, and I implemented every method from first principles in NumPy. That research shaped
             how I work: I think in systems and build from the mathematics up.
           </p>
