@@ -15,7 +15,7 @@ import { ThemeCurtain } from '@/components/layout/theme-curtain'
  * The internal names stay light and dark so every existing `dark:` style and
  * everyone's saved choice keep working.
  */
-export const THEME_NAMES = { light: 'Sosha Plata Jo', dark: 'ThabangVision' } as const
+export const THEME_NAMES = { light: 'Sosha Plata Jo', dark: 'Night' } as const
 
 export function ThemeToggle({ withLabel = false }: { withLabel?: boolean }) {
   const { theme, setTheme } = useTheme()

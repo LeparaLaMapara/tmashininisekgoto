@@ -7,11 +7,11 @@ import { workIndexSchema, breadcrumbSchema } from '@/lib/schema'
 import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
 
-/** Live products he built, linked out. Added 2026-11-17; no figures, by his request. */
+/** Live products he built, linked out. Added 2026-11-17; no figures, by his request.
+ * ThabangVision came off on 2026-12-21: he keeps the Work page to his professional story. */
 const LIVE = [
   { name: 'Sekhoto', text: 'Free school help for South African learners, Grade R to 12, built to work on a cheap phone.', href: 'https://sekhotomultiversity.com' },
   { name: 'Masepala', text: 'Plain-language facts on every South African municipality and ward, from public government data.', href: 'https://masepala.vercel.app' },
-  { name: 'ThabangVision', text: 'Rent camera gear and book photographers and filmmakers in South Africa.', href: 'https://www.thabangvision.com' },
 ]
 
 export const metadata: Metadata = {
